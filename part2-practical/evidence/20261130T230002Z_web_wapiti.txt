@@ -1,0 +1,47 @@
+# command: /Users/Bonzo/Library/Python/3.9/bin/wapiti -u http://127.0.0.1:8081/ -f txt -o /Users/Bonzo/projects/Network Security Assignment/Group Project/Practical Part/evidence/20261130T230002Z_web_wapiti_report.txt --flush-session --max-scan-time 240
+# started: 2026-11-30T23:00:02Z
+
+
+     __    __            _ _   _ _____
+    / / /\ \ \__ _ _ __ (_) |_(_)___ /
+    \ \/  \/ / _` | '_ \| | __| | |_ \
+     \  /\  / (_| | |_) | | |_| |___) |
+      \/  \/ \__,_| .__/|_|\__|_|____/
+                  |_|                 
+Wapiti 3.1.8 (wapiti-scanner.github.io)
+[*] Saving scan state, please wait...
+[!] Unable to import module ssl: No module named 'humanize'
+[!] Unable to find a module named ssl
+
+[*] Launching module cookieflags
+
+[*] Launching module redirect
+
+[*] Launching module upload
+
+[*] Launching module xss
+
+[*] Launching module http_headers
+Checking X-Frame-Options:
+X-Frame-Options is not set
+Checking X-Content-Type-Options:
+X-Content-Type-Options is not set
+
+[*] Launching module exec
+
+[*] Launching module csp
+CSP is not set
+
+[*] Launching module sql
+
+[*] Launching module ssrf
+
+[*] Launching module file
+
+[*] Launching module permanentxss
+
+[*] Generating report...
+A report has been generated in the file /Users/Bonzo/projects/Network Security Assignment/Group Project/Practical Part/evidence/20261130T230002Z_web_wapiti_report.txt
+
+# exit: 0
+# ended: 2026-11-30T23:00:08Z

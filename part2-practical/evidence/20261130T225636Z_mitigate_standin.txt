@@ -1,0 +1,22 @@
+# command: bash /Users/Bonzo/projects/Network Security Assignment/Group Project/Practical Part/scripts/harden_target.sh apply
+# started: 2026-11-30T22:56:36Z
+
+[harden] profile=standin mode=apply host=Bonzo-MBP
+[harden] backup: /Users/Bonzo/projects/Network Security Assignment/Group Project/Practical Part/.standin/hardening-backup-20261130T225636Z
+auth.json: password rotated, token rotated (values deliberately not printed)
+[harden] removed /backup/config.php.bak from the web root
+[harden] web upload directory set read-only (555)
+[harden] ftp upload directory set read-only (555)
+[harden] ftp.json: anonymous access disabled, write disabled
+server.py: verbose error handler replaced with a generic error page
+[harden] removed the traceback from /debug
+[standin] stopped web
+[standin] stopped ftp
+[standin] web  ok  http://127.0.0.1:8081/  (pid 7748)
+[standin] ftp  listening, anonymous access disabled by configuration  (pid 7749)
+[standin] exposure: ftp-anon=no backup-file=no admin-admin=no debug-traceback=no
+[harden] applied. retest with: bash scripts/lab.sh retest 127.0.0.1
+[harden] record what changed in templates/risk_register.csv (mitigation + retest_status)
+
+# exit: 0
+# ended: 2026-11-30T22:56:41Z

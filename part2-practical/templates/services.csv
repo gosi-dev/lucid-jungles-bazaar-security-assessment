@@ -1,0 +1,3 @@
+port,protocol,service,version_banner,state,evidence_file,scanned_at_utc
+8081,tcp,http,"Werkzeug/3.1.9 Python/3.9.6 (Flask development server)",open,evidence/20261130T230157Z_preflight.txt,2026-11-30T23:01:57Z
+2121,tcp,ftp,pyftpdlib 2.1.0,open,evidence/20261130T230157Z_preflight.txt,2026-11-30T23:01:57Z

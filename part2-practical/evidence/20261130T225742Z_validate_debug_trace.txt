@@ -1,0 +1,21 @@
+# command: bash -c curl -sS -i --max-time 10 http://127.0.0.1:8081/debug | head -30
+# started: 2026-11-30T22:57:43Z
+
+HTTP/1.1 500 INTERNAL SERVER ERROR
+Server: Werkzeug/3.1.9 Python/3.9.6
+Date: Mon, 30 Nov 2026 22:57:43 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 670
+Connection: close
+
+<pre>Traceback (most recent call last):
+  File "/Users/Bonzo/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 1823, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/Bonzo/Library/Python/3.9/lib/python/site-packages/flask/app.py", line 1799, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/Users/Bonzo/projects/Network Security Assignment/Group Project/Practical Part/.standin/server.py", line 51, in debug_page
+    raise RuntimeError("synthetic failure: connection string exposed in traceback")
+RuntimeError: synthetic failure: connection string exposed in traceback
+</pre>
+# exit: 0
+# ended: 2026-11-30T22:57:43Z

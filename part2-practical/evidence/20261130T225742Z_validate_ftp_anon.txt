@@ -1,0 +1,7 @@
+# command: bash -c curl -sS --max-time 10 ftp://127.0.0.1:2121/ | head -20
+# started: 2026-11-30T22:57:42Z
+
+drwxrwxrwx   3 Bonzo    staff          96 Nov 30 22:56 upload
+
+# exit: 0
+# ended: 2026-11-30T22:57:42Z

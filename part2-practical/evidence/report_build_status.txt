@@ -1,0 +1,8 @@
+build: 2026-11-30 23:20:59 UTC
+placeholder table rows (TBD): 0
+candidate rows (planned, not tested): 4
+  · | F-05 | CANDIDATE | 192.168.56.101 (planned) | 21/tcp | ftp | vsftpd 2.3.4 smiley backdoor | the banner identifies vsft
+  · | F-06 | CANDIDATE | 192.168.56.101 (planned) | 3632/tcp | distcc | distcc daemon command execution | distccd reachable 
+  · | F-07 | CANDIDATE | 192.168.56.101 (planned) | 139/tcp | netbios-ssn | Samba username map script injection | the userna
+  · | F-08 | CANDIDATE | 192.168.56.101 (planned) | 8180/tcp | http | Tomcat manager default credentials | the manager appli
+warnings (0):

