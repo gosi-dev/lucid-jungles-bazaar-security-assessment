@@ -82,7 +82,7 @@ discovery phase.
 | 38–46 | Fill `templates/*.csv` from the evidence files — **only with what you can point at**. Writer starts at minute 10 in parallel. | Writer | 5 CSVs |
 | 46–52 | `python3 build_report.py --pdf` → `report_part2.pdf`. Read the warnings it prints. | Writer | PDF |
 | 52–57 | `bash scripts/lab.sh collect` → `evidence_bundle_<timestamp>.zip` + `SHA256SUMS_<timestamp>.txt` in the project root; commit and push to the GitHub repo. | Driver | bundle + commit |
-| 57–60 | Record the demo (screen + voice, 3–5 min) using `video_script.md` as the narration. A phone camera on the screen is acceptable and faster. | Presenter | `demo.mp4` |
+| 57–60 | Present from `P-P2_presentation.pptx` (script is in the speaker notes, handout is `slide_script.md`) and record the demo, 3–5 min, using `video_script.md` as the narration. A phone camera on the screen is acceptable and faster. | Presenter | `P-P2_presentation.pptx` + recording |
 
 **Minimum viable submission** if the clock beats you: `report_part2.pdf`, the evidence
 bundle, the repo push, and *any* recorded demo. The 2 marks for the video are only lost
@@ -109,6 +109,9 @@ Practical Part/
 ├── build_report.py          CSVs -> tables -> report_part2_built.md -> PDF
 ├── md2pdf.py                Markdown -> PDF (Chrome headless; copied from Laboratory 2)
 ├── video_script.md          3-5 minute demo script and shot list
+├── make_slides.py           builds the deck and the handout from the same shot list
+├── P-P2_presentation.pptx   9 slides, one per shot; the spoken script is in the notes
+├── slide_script.md          slide-by-slide handout: what is on screen, what is said
 ├── scripts/
 │   ├── lab.sh               phased runner: doctor|preflight|discover|scan|vuln|web|validate|mitigate|retest|collect
 │   ├── standin_target.sh    Branch B target: start|stop|restart|status|reset (no downloads)
